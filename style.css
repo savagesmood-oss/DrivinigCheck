@@ -1,0 +1,27 @@
+
+.Airtime{
+    background-color: #cd4a4a;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.Bundle{
+    background-color: #4910c4;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.Electricity{
+    background-color: #2d11de;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.226);
+    text color: blue;
+}
+.Symbol{
+    width: 4rem;;
+}
+.parent_container{
+    background-color: #purple;
+    display: flex;
+}
